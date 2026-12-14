@@ -1,10 +1,10 @@
-# grbsoftware.github.io
+# grbsoftware.github.io → mesophenom.com
 
-The hub for everything grbsoftware makes: https://grbsoftware.github.io/
+The hub for everything Mesophenom publishes: https://www.mesophenom.com/ (the GitHub Pages site grbsoftware.github.io, under a custom domain; the old address redirects here)
 
 - `index.html` — the link page (projects + tip jar).
-- `crumbs.js` — the shared "More from grbsoftware" footer every public project loads.
-- `robots.txt`, `sitemap.xml` — these cover the WHOLE grbsoftware.github.io domain, including every
+- `crumbs.js` — the shared "More from Mesophenom" footer every public project loads.
+- `robots.txt`, `sitemap.xml` — these cover the WHOLE mesophenom.com domain, including every
   project site under it (/licorice/, /Radiance/, /Sjonis/). A project repo can't have its own.
 
 ## Add the footer to a project
@@ -12,8 +12,8 @@ The hub for everything grbsoftware makes: https://grbsoftware.github.io/
 Paste where the footer should go:
 
 ```html
-<grb-crumbs><a href="https://grbsoftware.github.io/">More from grbsoftware</a></grb-crumbs>
-<script src="https://grbsoftware.github.io/crumbs.js" defer></script>
+<grb-crumbs><a href="https://www.mesophenom.com/">More from Mesophenom</a></grb-crumbs>
+<script src="https://www.mesophenom.com/crumbs.js" defer></script>
 ```
 
 The plain link inside is what search engines and no-JS visitors see. The footer takes the page's

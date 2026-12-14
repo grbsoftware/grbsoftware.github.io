@@ -1,10 +1,10 @@
-/* grbsoftware breadcrumbs: a small "more from grbsoftware" footer for every public project.
+/* Mesophenom breadcrumbs: a small "more from Mesophenom" footer for every public project.
 
    Put this where the footer should go (the link inside is what search engines and
    no-JS visitors see; the script swaps in the full footer):
 
-     <grb-crumbs><a href="https://grbsoftware.github.io/">More from grbsoftware</a></grb-crumbs>
-     <script src="https://grbsoftware.github.io/crumbs.js" defer></script>
+     <grb-crumbs><a href="https://www.mesophenom.com/">More from Mesophenom</a></grb-crumbs>
+     <script src="https://www.mesophenom.com/crumbs.js" defer></script>
 
    Options on the element:
      here="licorice"   hide this project from the list (auto-detected from the URL otherwise)
@@ -13,7 +13,7 @@
    To add a project or change the tip link, edit PROJECTS / TIP below. Every site
    picks the change up on its next page load. Keep index.html's list in step. */
 (() => {
-  const HUB = 'https://grbsoftware.github.io/';
+  const HUB = 'https://www.mesophenom.com/';
   const TIP = { href: 'https://ko-fi.com/grbsoftware', label: 'Tip jar' };
   const PROJECTS = [
     { id: 'licorice', name: 'Licorice', line: 'a fresh coloring page every time', href: HUB + 'licorice/', dot: '#9447cf' },
@@ -77,9 +77,9 @@ grb-crumbs{display:block}
     const tone = el.getAttribute('tone');
     const others = PROJECTS.filter(p => p.id !== here);
     const onHub = location.href.toLowerCase().replace(/index\.html$/, '') === HUB;
-    el.innerHTML = `<nav class="grbc"${tone ? ` data-tone="${esc(tone)}"` : ''} aria-label="More from grbsoftware">
+    el.innerHTML = `<nav class="grbc"${tone ? ` data-tone="${esc(tone)}"` : ''} aria-label="More from Mesophenom">
   <div class="grbc-in">
-    <div class="grbc-head"><span class="grbc-title">More from grbsoftware</span>${onHub ? '' : `<a class="grbc-all" href="${HUB}">All projects &rarr;</a>`}</div>
+    <div class="grbc-head"><span class="grbc-title">More from Mesophenom</span>${onHub ? '' : `<a class="grbc-all" href="${HUB}">All projects &rarr;</a>`}</div>
     <ul class="grbc-list">${others.map(p => `<li><a href="${esc(p.href)}"><span class="grbc-dot" style="background:${esc(p.dot)}"></span><span class="grbc-name">${esc(p.name)}</span><span class="grbc-line">${esc(p.line)}</span></a></li>`).join('')}</ul>
     <a class="grbc-tip" href="${esc(TIP.href)}" target="_blank" rel="noopener">${cup}<span>${esc(TIP.label)}</span></a>
   </div>
